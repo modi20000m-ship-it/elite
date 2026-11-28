@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ÉLITE — Beyond the Ordinary</title>
+  <meta name="description" content="ÉLITE — premium clothing, watches and accessories. Beyond the Ordinary.">
+  <link rel="icon" href="images/logo-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="is-loading">
+
+  <!-- ===================== PRELOADER ===================== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__inner">
+      <span class="preloader__mark">É</span>
+      <div class="preloader__bar"><span id="preloaderBar"></span></div>
+      <span class="preloader__count" id="preloaderCount">0</span>
+    </div>
+  </div>
+
+  <!-- Custom cursor (desktop only) -->
+  <div class="cursor" id="cursor"><span class="cursor__label">View</span></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- Scroll progress -->
+  <div class="progress" id="progress"></div>
+
+  <!-- Film grain overlay -->
+  <div class="grain"></div>
+
+  <!-- ===================== ANNOUNCEMENT ===================== -->
+  <div class="announce">
+    <div class="announce__track">
+      <span>Complimentary delivery across Lebanon on orders over $150</span>
+      <span>Signature gift packaging on every order</span>
+      <span>Cash on delivery available</span>
+    </div>
+  </div>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <a href="#collections" class="nav__link"><span data-text="Collections">Collections</span></a>
+        <a href="#featured" class="nav__link"><span data-text="New In">New In</span></a>
+        <a href="#lookbook" class="nav__link"><span data-text="Lookbook">Lookbook</span></a>
+        <a href="#story" class="nav__link"><span data-text="Our Story">Our Story</span></a>
+      </nav>
+
+      <a href="#" class="logo">ÉLITE</a>
+
+      <div class="header__actions">
+        <a href="#" aria-label="Search" class="icon-btn">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        </a>
+        <a href="#" aria-label="Account" class="icon-btn hide-mobile">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+        </a>
+        <a href="#" class="icon-btn cart" aria-label="Bag">
+          <svg viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6L5 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg>
+          <span class="cart__count" id="cartCount">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="hero">
+      <div class="hero__bg"></div>
+
+      <!-- Floating images (move with the mouse) -->
+      <div class="hero__float hero__float--1" data-depth="30">
+        <img src="images/watch.jpg" alt="ÉLITE watch">
+      </div>
+      <div class="hero__float hero__float--2" data-depth="-24">
+        <img src="images/knit.jpg" alt="ÉLITE knit">
+      </div>
+      <div class="hero__float hero__float--3" data-depth="18">
+        <img src="images/model.jpg" alt="ÉLITE model">
+      </div>
+      <div class="hero__float hero__float--4" data-depth="-14">
+        <img src="images/bags.jpg" alt="ÉLITE packaging">
+      </div>
+
+      <div class="hero__content">
+        <p class="eyebrow hero__eyebrow">Autumn / Winter 2026</p>
+        <h1 class="hero__title" aria-label="ÉLITE">
+          <span class="char">É</span><span class="char">L</span><span class="char">I</span><span class="char">T</span><span class="char">E</span>
+        </h1>
+        <div class="hero__tagline">
+          <span class="line"></span>
+          <span>Beyond the Ordinary</span>
+          <span class="line"></span>
+        </div>
+        <div class="hero__buttons">
+          <a href="#featured" class="btn btn--light magnetic"><span>Shop the Collection</span></a>
+          <a href="#lookbook" class="btn btn--ghost magnetic"><span>View Lookbook</span></a>
+        </div>
+      </div>
+
+      <a href="#marquee" class="hero__scroll" aria-label="Scroll down">
+        <span class="hero__scroll-text">Scroll</span>
+        <span class="hero__scroll-line"><span></span></span>
+      </a>
+    </section>
+
+    <!-- ===================== MARQUEE ===================== -->
+    <div class="marquee" id="marquee">
+      <div class="marquee__track" id="marqueeTrack">
+        <span>Timeless Design</span><i>É</i>
+        <span>Crafted Quality</span><i>É</i>
+        <span>Quiet Luxury</span><i>É</i>
+        <span>Beyond the Ordinary</span><i>É</i>
+        <span>Timeless Design</span><i>É</i>
+        <span>Crafted Quality</span><i>É</i>
+        <span>Quiet Luxury</span><i>É</i>
+        <span>Beyond the Ordinary</span><i>É</i>
+      </div>
+    </div>
+
+    <!-- ===================== INTRO STATEMENT ===================== -->
+    <section class="statement">
+      <div class="container">
+        <p class="eyebrow reveal-up">The House of ÉLITE</p>
+        <h2 class="statement__text split">
+          We believe true luxury is quiet. It lives in the weight of a fabric,
+          the precision of a stitch, and the calm of a perfectly balanced silhouette.
+        </h2>
+      </div>
+    </section>
+
+    <!-- ===================== COLLECTIONS ===================== -->
+    <section class="section" id="collections">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow reveal-up">Curated for you</p>
+          <h2 class="section__title split">The Collections</h2>
+        </div>
+
+        <div class="collections">
+          <a href="#" class="collection collection--tall img-reveal" data-cursor="Explore">
+            <div class="collection__media"><img src="images/model.jpg" alt="Apparel collection" data-speed="0.08"></div>
+            <div class="collection__info">
+              <span class="collection__num">01</span>
+              <p>Essentials</p>
+              <h3>Apparel</h3>
+              <span class="link">Explore</span>
+            </div>
+          </a>
+
+          <a href="#" class="collection img-reveal" data-cursor="Explore">
+            <div class="collection__media"><img src="images/watch.jpg" alt="Timepieces collection" data-speed="0.06"></div>
+            <div class="collection__info">
+              <span class="collection__num">02</span>
+              <p>Precision</p>
+              <h3>Timepieces</h3>
+              <span class="link">Explore</span>
+            </div>
+          </a>
+
+          <a href="#" class="collection img-reveal" data-cursor="Explore">
+            <div class="collection__media"><img src="images/bags.jpg" alt="Accessories collection" data-speed="0.06"></div>
+            <div class="collection__info">
+              <span class="collection__num">03</span>
+              <p>Details</p>
+              <h3>Accessories</h3>
+              <span class="link">Explore</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== NEW ARRIVALS ===================== -->
+    <section class="section section--cream" id="featured">
+      <div class="container">
+        <div class="section__head section__head--row">
+          <div>
+            <p class="eyebrow reveal-up">Just arrived</p>
+            <h2 class="section__title split">New Arrivals</h2>
+          </div>
+          <div class="filters reveal-up">
+            <button class="filter is-active" data-filter="all">All</button>
+            <button class="filter" data-filter="apparel">Apparel</button>
+            <button class="filter" data-filter="watches">Watches</button>
+          </div>
+        </div>
+
+        <div class="products">
+          <!-- Each product has 2 images: the second shows on hover -->
+          <article class="product reveal-up" data-cat="apparel">
+            <div class="product__img" data-cursor="Quick view">
+              <img src="images/model.jpg" alt="Signature Tee" class="img-main">
+              <img src="images/tees.jpg" alt="Signature Tee alternate" class="img-hover">
+              <span class="badge">New</span>
+              <button class="product__wish" aria-label="Add to wishlist">
+                <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.5-7 10-7 10z"/></svg>
+              </button>
+              <button class="product__add" data-name="Signature Tee — Black">Add to Bag</button>
+            </div>
+            <div class="product__info">
+              <div>
+                <h3>Signature Tee — Black</h3>
+                <div class="swatches"><i style="background:#0B0B0B"></i><i style="background:#E8E1D6"></i><i style="background:#A89B8A"></i></div>
+              </div>
+              <p>$65</p>
+            </div>
+          </article>
+
+          <article class="product reveal-up" data-cat="apparel">
+            <div class="product__img" data-cursor="Quick view">
+              <img src="images/knit.jpg" alt="Cashmere Knit" class="img-main">
+              <img src="images/bags.jpg" alt="Cashmere Knit packaging" class="img-hover">
+              <button class="product__wish" aria-label="Add to wishlist">
+                <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.5-7 10-7 10z"/></svg>
+              </button>
+              <button class="product__add" data-name="Cashmere Knit — Sand">Add to Bag</button>
+            </div>
+            <div class="product__info">
+              <div>
+                <h3>Cashmere Knit — Sand</h3>
+                <div class="swatches"><i style="background:#CFC5B5"></i><i style="background:#0B0B0B"></i></div>
+              </div>
+              <p>$180</p>
+            </div>
+          </article>
+
+          <article class="product reveal-up" data-cat="watches">
+            <div class="product__img" data-cursor="Quick view">
+              <img src="images/watch.jpg" alt="Noir Automatic Watch" class="img-main">
+              <img src="images/arrival.jpg" alt="Noir Automatic Watch strap" class="img-hover">
+              <span class="badge badge--gold">Limited</span>
+              <button class="product__wish" aria-label="Add to wishlist">
+                <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.5-7 10-7 10z"/></svg>
+              </button>
+              <button class="product__add" data-name="Noir Automatic Watch">Add to Bag</button>
+            </div>
+            <div class="product__info">
+              <div>
+                <h3>Noir Automatic Watch</h3>
+                <div class="swatches"><i style="background:#B8B8B8"></i><i style="background:#0B0B0B"></i></div>
+              </div>
+              <p>$420</p>
+            </div>
+          </article>
+
+          <article class="product reveal-up" data-cat="apparel">
+            <div class="product__img" data-cursor="Quick view">
+              <img src="images/tees.jpg" alt="Essential Tee Set" class="img-main">
+              <img src="images/model.jpg" alt="Essential Tee worn" class="img-hover">
+              <button class="product__wish" aria-label="Add to wishlist">
+                <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.5-7 10-7 10z"/></svg>
+              </button>
+              <button class="product__add" data-name="Essential Tee Set">Add to Bag</button>
+            </div>
+            <div class="product__info">
+              <div>
+                <h3>Essential Tee Set</h3>
+                <div class="swatches"><i style="background:#0B0B0B"></i><i style="background:#E8E1D6"></i><i style="background:#FFFFFF"></i></div>
+              </div>
+              <p>$150</p>
+            </div>
+          </article>
+
+          <article class="product reveal-up" data-cat="watches">
+            <div class="product__img" data-cursor="Quick view">
+              <img src="images/arrival.jpg" alt="Leather Strap Watch" class="img-main">
+              <img src="images/watch.jpg" alt="Leather Strap Watch box" class="img-hover">
+              <span class="badge">New</span>
+              <button class="product__wish" aria-label="Add to wishlist">
+                <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.5-7 10-7 10z"/></svg>
+              </button>
+              <button class="product__add" data-name="Leather Strap Watch">Add to Bag</button>
+            </div>
+            <div class="product__info">
+              <div>
+                <h3>Leather Strap Watch</h3>
+                <div class="swatches"><i style="background:#0B0B0B"></i><i style="background:#6B4E37"></i></div>
+              </div>
+              <p>$360</p>
+            </div>
+          </article>
+
+          <article class="product reveal-up" data-cat="apparel">
+            <div class="product__img" data-cursor="Quick view">
+              <img src="images/bags.jpg" alt="Gift Set" class="img-main">
+              <img src="images/thank-you-card.jpg" alt="Gift Set card" class="img-hover">
+              <button class="product__wish" aria-label="Add to wishlist">
+                <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.5-7 10-7 10z"/></svg>
+              </button>
+              <button class="product__add" data-name="The ÉLITE Gift Set">Add to Bag</button>
+            </div>
+            <div class="product__info">
+              <div>
+                <h3>The ÉLITE Gift Set</h3>
+                <div class="swatches"><i style="background:#0B0B0B"></i></div>
+              </div>
+              <p>$240</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="center reveal-up">
+          <a href="#" class="btn btn--dark magnetic"><span>View All Products</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== LOOKBOOK (horizontal scroll) ===================== -->
+    <section class="lookbook" id="lookbook">
+      <div class="lookbook__sticky">
+        <div class="lookbook__head container">
+          <div>
+            <p class="eyebrow eyebrow--gold">Lookbook</p>
+            <h2 class="section__title">The Season, <em>Curated.</em></h2>
+          </div>
+          <span class="lookbook__counter"><b id="lbCurrent">01</b> / 06</span>
+        </div>
+
+        <div class="lookbook__track" id="lookbookTrack">
+          <figure class="look" data-cursor="Drag">
+            <img src="images/model.jpg" alt="Look 1">
+            <figcaption><span>01</span>The Signature Black</figcaption>
+          </figure>
+          <figure class="look look--wide" data-cursor="Drag">
+            <img src="images/bags.jpg" alt="Look 2">
+            <figcaption><span>02</span>Wrapped in Noir</figcaption>
+          </figure>
+          <figure class="look" data-cursor="Drag">
+            <img src="images/knit.jpg" alt="Look 3">
+            <figcaption><span>03</span>Soft Cashmere</figcaption>
+          </figure>
+          <figure class="look look--wide" data-cursor="Drag">
+            <img src="images/watch.jpg" alt="Look 4">
+            <figcaption><span>04</span>Measured in Moments</figcaption>
+          </figure>
+          <figure class="look" data-cursor="Drag">
+            <img src="images/tees.jpg" alt="Look 5">
+            <figcaption><span>05</span>Everyday Essentials</figcaption>
+          </figure>
+          <figure class="look look--wide" data-cursor="Drag">
+            <img src="images/thank-you-card.jpg" alt="Look 6">
+            <figcaption><span>06</span>With Gratitude</figcaption>
+          </figure>
+        </div>
+
+        <div class="lookbook__bar container"><span id="lookbookBar"></span></div>
+      </div>
+    </section>
+
+    <!-- ===================== STORY ===================== -->
+    <section class="story" id="story">
+      <div class="container story__inner">
+        <div class="story__visual">
+          <div class="story__img img-reveal">
+            <img src="images/knit.jpg" alt="ÉLITE craftsmanship" data-speed="0.1">
+          </div>
+          <div class="story__badge" data-speed="-0.12">
+            <img src="images/logo-icon.png" alt="ÉLITE monogram" class="spin-slow">
+          </div>
+        </div>
+
+        <div class="story__text">
+          <p class="eyebrow eyebrow--gold reveal-up">Our Story</p>
+          <h2 class="split">Designed for those who move <em>beyond the ordinary.</em></h2>
+          <p class="reveal-up">
+            ÉLITE was born from a simple belief: the finest things don't need
+            to shout. Every piece is chosen to be worn for years, not seasons —
+            refined essentials for a life lived with intention.
+          </p>
+          <p class="reveal-up">
+            From the first sketch to the final ribbon on your box, every detail
+            is considered.
+          </p>
+          <div class="stats">
+            <div class="reveal-up"><strong><span class="counter" data-target="100">0</span>%</strong><span>Premium materials</span></div>
+            <div class="reveal-up"><strong><span class="counter" data-target="12">0</span>K+</strong><span>Community</span></div>
+            <div class="reveal-up"><strong><span class="counter" data-target="2026">0</span></strong><span>Established</span></div>
+          </div>
+          <a href="#" class="link link--light reveal-up">Read our story</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PARALLAX BANNER ===================== -->
+    <section class="banner">
+      <div class="banner__img">
+        <img src="images/bags.jpg" alt="ÉLITE packaging" data-speed="0.2">
+      </div>
+      <div class="banner__content">
+        <p class="eyebrow eyebrow--gold reveal-up">The Gift of ÉLITE</p>
+        <h2 class="split">Every order arrives<br><em>like a gift.</em></h2>
+        <a href="#featured" class="btn btn--light magnetic reveal-up"><span>Shop Gifts</span></a>
+      </div>
+    </section>
+
+    <!-- ===================== PROMISES ===================== -->
+    <section class="promises">
+      <div class="container promises__grid">
+        <div class="promise reveal-up">
+          <svg viewBox="0 0 24 24"><path d="M3 7h12v10H3zM15 10h4l2 3v4h-6z"/><circle cx="7" cy="18" r="1.5"/><circle cx="18" cy="18" r="1.5"/></svg>
+          <h4>Fast Delivery</h4>
+          <p>Across Lebanon in 1–3 days</p>
+        </div>
+        <div class="promise reveal-up">
+          <svg viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12"/><path d="M4 12h16M12 8v12M12 8c-2-4-6-3-5 0M12 8c2-4 6-3 5 0"/></svg>
+          <h4>Signature Packaging</h4>
+          <p>Every order, gift-ready</p>
+        </div>
+        <div class="promise reveal-up">
+          <svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0114-5l2-2v6h-6l2-2a5 5 0 10 1 6"/></svg>
+          <h4>Easy Returns</h4>
+          <p>14 days, no questions</p>
+        </div>
+        <div class="promise reveal-up">
+          <svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/><path d="M8 12l3 3 5-6"/></svg>
+          <h4>Secure Checkout</h4>
+          <p>Cash on delivery available</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section class="section testimonials">
+      <div class="container">
+        <p class="eyebrow reveal-up center-text">Kind words</p>
+        <div class="quotes" id="quotes">
+          <blockquote class="quote is-active">
+            <p>"The quality is on another level. The packaging alone felt like opening a gift from a luxury house."</p>
+            <cite>— Customer name, Beirut</cite>
+          </blockquote>
+          <blockquote class="quote">
+            <p>"Minimal, elegant and perfectly cut. ÉLITE has become my go-to for everyday essentials."</p>
+            <cite>— Customer name, Jounieh</cite>
+          </blockquote>
+          <blockquote class="quote">
+            <p>"Ordered the Noir watch as a gift. Arrived next day, beautifully wrapped. Simply perfect."</p>
+            <cite>— Customer name, Byblos</cite>
+          </blockquote>
+        </div>
+        <div class="quotes__dots" id="quoteDots">
+          <button class="is-active" aria-label="Quote 1"></button>
+          <button aria-label="Quote 2"></button>
+          <button aria-label="Quote 3"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== INSTAGRAM ===================== -->
+    <section class="section insta">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow reveal-up">Follow the journey</p>
+          <h2 class="section__title split">@elite.lb</h2>
+        </div>
+      </div>
+      <div class="insta__grid">
+        <a href="https://instagram.com/elite.lb" target="_blank" class="insta__item reveal-up" data-cursor="Follow"><img src="images/model.jpg" alt="Instagram post"></a>
+        <a href="https://instagram.com/elite.lb" target="_blank" class="insta__item reveal-up" data-cursor="Follow"><img src="images/arrival.jpg" alt="Instagram post"></a>
+        <a href="https://instagram.com/elite.lb" target="_blank" class="insta__item reveal-up" data-cursor="Follow"><img src="images/knit.jpg" alt="Instagram post"></a>
+        <a href="https://instagram.com/elite.lb" target="_blank" class="insta__item reveal-up" data-cursor="Follow"><img src="images/tees.jpg" alt="Instagram post"></a>
+        <a href="https://instagram.com/elite.lb" target="_blank" class="insta__item reveal-up" data-cursor="Follow"><img src="images/watch.jpg" alt="Instagram post"></a>
+        <a href="https://instagram.com/elite.lb" target="_blank" class="insta__item reveal-up" data-cursor="Follow"><img src="images/thank-you-card.jpg" alt="Instagram post"></a>
+      </div>
+    </section>
+
+    <!-- ===================== NEWSLETTER ===================== -->
+    <section class="newsletter" id="contact">
+      <div class="newsletter__mark" data-speed="-0.15">É</div>
+      <div class="container newsletter__inner">
+        <p class="eyebrow eyebrow--gold reveal-up">The Inner Circle</p>
+        <h2 class="split">Be the first to know.</h2>
+        <p class="reveal-up">Private launches, early access and stories from the house of ÉLITE.</p>
+        <form class="newsletter__form reveal-up" id="newsletterForm">
+          <input type="email" placeholder="Your email address" required>
+          <button type="submit" class="btn btn--light"><span>Subscribe</span></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="images/logo-icon.png" alt="ÉLITE" class="footer__logo">
+        <p>Beyond the Ordinary.</p>
+        <div class="socials">
+          <a href="https://instagram.com/elite.lb" target="_blank" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></svg>
+          </a>
+          <a href="#" aria-label="TikTok">
+            <svg viewBox="0 0 24 24"><path d="M14 3v12a3.5 3.5 0 11-3.5-3.5M14 3c.5 3 2.5 5 5.5 5"/></svg>
+          </a>
+          <a href="#" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-4-1z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h5>Shop</h5>
+        <a href="#">Apparel</a>
+        <a href="#">Timepieces</a>
+        <a href="#">Accessories</a>
+        <a href="#">Gift Sets</a>
+      </div>
+      <div>
+        <h5>Help</h5>
+        <a href="#">Shipping</a>
+        <a href="#">Returns</a>
+        <a href="#">Size Guide</a>
+        <a href="#">FAQ</a>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <a href="#">Beirut, Lebanon</a>
+        <a href="mailto:hello@elite.lb">hello@elite.lb</a>
+        <a href="#">+961 00 000 000</a>
+      </div>
+    </div>
+
+    <div class="footer__big" aria-hidden="true">ÉLITE</div>
+
+    <div class="container footer__bottom">
+      <p>© 2026 ÉLITE. All rights reserved.</p>
+      <a href="#" class="to-top" id="toTop">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Toast -->
+  <div class="toast" id="toast">
+    <img src="images/logo-icon.png" alt="">
+    <div><b>Added to bag</b><span id="toastText"></span></div>
+  </div>
+
+  <!-- ===================== SCRIPT ===================== -->
+  <script>
+  (() => {
+    const $ = (s, c = document) => c.querySelector(s);
+    const $$ = (s, c = document) => [...c.querySelectorAll(s)];
+    const isTouch = matchMedia('(hover: none)').matches;
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    /* ---------- Split headings into words (slide-up effect) ---------- */
+    $$('.split').forEach(el => {
+      const walk = node => {
+        [...node.childNodes].forEach(child => {
+          if (child.nodeType === 3) {
+            const frag = document.createDocumentFragment();
+            child.textContent.split(/(\s+)/).forEach(part => {
+              if (!part.trim()) { frag.appendChild(document.createTextNode(part)); return; }
+              const w = document.createElement('span'); w.className = 'w';
+              const i = document.createElement('span'); i.className = 'wi'; i.textContent = part;
+              w.appendChild(i); frag.appendChild(w);
+            });
+            child.replaceWith(frag);
+          } else if (child.nodeType === 1 && child.tagName !== 'BR') walk(child);
+        });
+      };
+      walk(el);
+      $$('.wi', el).forEach((w, i) => w.style.transitionDelay = (i * 0.045) + 's');
+    });
+
+    /* ---------- Preloader ---------- */
+    const bar = $('#preloaderBar'), num = $('#preloaderCount');
+    let p = 0;
+    const tick = setInterval(() => {
+      p = Math.min(100, p + Math.random() * 14 + 4);
+      bar.style.width = p + '%';
+      num.textContent = Math.floor(p);
+      if (p >= 100) {
+        clearInterval(tick);
+        setTimeout(() => {
+          document.body.classList.remove('is-loading');
+          document.body.classList.add('is-loaded');
+        }, 350);
+      }
+    }, reduced ? 10 : 90);
+
+    /* ---------- Reveal on scroll ---------- */
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.18, rootMargin: '0px 0px -40px 0px' });
+    $$('.reveal-up, .split, .img-reveal').forEach(el => io.observe(el));
+
+    // Stagger items in grids
+    $$('.products, .promises__grid, .insta__grid, .stats').forEach(g =>
+      [...g.children].forEach((c, i) => c.style.transitionDelay = (i % 4) * 0.1 + 's'));
+
+    /* ---------- Counters ---------- */
+    const cio = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        const el = e.target, target = +el.dataset.target, start = performance.now();
+        const run = now => {
+          const t = Math.min(1, (now - start) / 1800);
+          el.textContent = Math.floor(target * (1 - Math.pow(1 - t, 4)));
+          if (t < 1) requestAnimationFrame(run);
+        };
+        requestAnimationFrame(run);
+        cio.unobserve(el);
+      });
+    }, { threshold: 0.6 });
+    $$('.counter').forEach(c => cio.observe(c));
+
+    /* ---------- Scroll effects: header, progress, parallax, lookbook, marquee ---------- */
+    const header = $('#header'), progress = $('#progress');
+    const parallax = $$('[data-speed]');
+    const lookbook = $('#lookbook'), track = $('#lookbookTrack'), lbBar = $('#lookbookBar'), lbCur = $('#lbCurrent');
+    const marquee = $('#marqueeTrack');
+    let lastY = 0, mqX = 0, mqSpeed = 0;
+
+    const setLookbookHeight = () => {
+      if (innerWidth <= 860) { lookbook.style.height = ''; track.style.transform = ''; return; }
+      const dist = track.scrollWidth - innerWidth + 80;
+      lookbook.style.height = (innerHeight + dist) + 'px';
+    };
+    setLookbookHeight();
+    addEventListener('resize', setLookbookHeight);
+    addEventListener('load', setLookbookHeight);
+
+    const onScroll = () => {
+      const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+      progress.style.transform = `scaleX(${y / h})`;
+
+      header.classList.toggle('header--scrolled', y > 60);
+      header.classList.toggle('header--hidden', y > lastY && y > 400);
+      mqSpeed = (y - lastY) * 0.4;
+      lastY = y;
+
+      if (!reduced) parallax.forEach(el => {
+        const r = el.parentElement.getBoundingClientRect();
+        const offset = (r.top + r.height / 2 - innerHeight / 2) * +el.dataset.speed;
+        el.style.transform = `translate3d(0, ${offset}px, 0)` + (el.tagName === 'IMG' ? ' scale(1.15)' : '');
+      });
+
+      if (innerWidth > 860) {
+        const r = lookbook.getBoundingClientRect();
+        const dist = track.scrollWidth - innerWidth + 80;
+        const prog = Math.min(1, Math.max(0, -r.top / (lookbook.offsetHeight - innerHeight)));
+        track.style.transform = `translate3d(${-prog * dist}px,0,0)`;
+        lbBar.style.transform = `scaleX(${prog})`;
+        lbCur.textContent = String(Math.min(6, Math.floor(prog * 5.99) + 1)).padStart(2, '0');
+      }
+    };
+    addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    // Marquee speeds up while scrolling
+    const mq = () => {
+      mqX -= 0.6 + Math.abs(mqSpeed);
+      mqSpeed *= 0.9;
+      const half = marquee.scrollWidth / 2;
+      if (-mqX >= half) mqX += half;
+      marquee.style.transform = `translate3d(${mqX}px,0,0)`;
+      requestAnimationFrame(mq);
+    };
+    if (!reduced) mq();
+
+    /* ---------- Hero mouse parallax ---------- */
+    const hero = $('#hero');
+    if (!isTouch) hero.addEventListener('mousemove', e => {
+      const x = e.clientX / innerWidth - 0.5, y = e.clientY / innerHeight - 0.5;
+      $$('.hero__float').forEach(f => {
+        const d = +f.dataset.depth;
+        f.style.translate = `${x * d}px ${y * d}px`;
+      });
+    });
+
+    /* ---------- Custom cursor ---------- */
+    const cursor = $('#cursor'), dot = $('#cursorDot'), label = $('.cursor__label');
+    if (!isTouch) {
+      let mx = 0, my = 0, cx = 0, cy = 0;
+      addEventListener('mousemove', e => {
+        mx = e.clientX; my = e.clientY;
+        dot.style.transform = `translate(${mx}px, ${my}px)`;
+      });
+      const loop = () => {
+        cx += (mx - cx) * 0.15; cy += (my - cy) * 0.15;
+        cursor.style.transform = `translate(${cx}px, ${cy}px)`;
+        requestAnimationFrame(loop);
+      };
+      loop();
+      $$('a, button').forEach(el => {
+        el.addEventListener('mouseenter', () => cursor.classList.add('is-hover'));
+        el.addEventListener('mouseleave', () => cursor.classList.remove('is-hover'));
+      });
+      $$('[data-cursor]').forEach(el => {
+        el.addEventListener('mouseenter', () => { label.textContent = el.dataset.cursor; cursor.classList.add('is-view'); });
+        el.addEventListener('mouseleave', () => cursor.classList.remove('is-view'));
+      });
+    }
+
+    /* ---------- Magnetic buttons ---------- */
+    if (!isTouch) $$('.magnetic').forEach(btn => {
+      btn.addEventListener('mousemove', e => {
+        const r = btn.getBoundingClientRect();
+        const x = e.clientX - r.left - r.width / 2, y = e.clientY - r.top - r.height / 2;
+        btn.style.transform = `translate(${x * 0.25}px, ${y * 0.35}px)`;
+      });
+      btn.addEventListener('mouseleave', () => btn.style.transform = '');
+    });
+
+    /* ---------- Mobile menu ---------- */
+    const toggle = $('#menuToggle'), nav = $('#nav');
+    toggle.addEventListener('click', () => {
+      nav.classList.toggle('nav--open');
+      toggle.classList.toggle('is-active');
+      document.body.classList.toggle('no-scroll');
+    });
+    $$('a', nav).forEach(a => a.addEventListener('click', () => {
+      nav.classList.remove('nav--open'); toggle.classList.remove('is-active');
+      document.body.classList.remove('no-scroll');
+    }));
+
+    /* ---------- Product filters ---------- */
+    $$('.filter').forEach(f => f.addEventListener('click', () => {
+      $$('.filter').forEach(x => x.classList.remove('is-active'));
+      f.classList.add('is-active');
+      const cat = f.dataset.filter;
+      $$('.product').forEach(p => {
+        const show = cat === 'all' || p.dataset.cat === cat;
+        p.classList.toggle('is-hidden', !show);
+      });
+    }));
+
+    /* ---------- Add to bag + toast ---------- */
+    let count = 0, toastTimer;
+    const counter = $('#cartCount'), toast = $('#toast'), toastText = $('#toastText');
+    $$('.product__add').forEach(btn => btn.addEventListener('click', () => {
+      counter.textContent = ++count;
+      counter.classList.remove('bump'); void counter.offsetWidth; counter.classList.add('bump');
+      toastText.textContent = btn.dataset.name;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2600);
+    }));
+    $$('.product__wish').forEach(w => w.addEventListener('click', () => w.classList.toggle('is-active')));
+
+    /* ---------- Testimonials slider ---------- */
+    const quotes = $$('.quote'), dots = $$('#quoteDots button');
+    let qi = 0;
+    const showQuote = i => {
+      quotes[qi].classList.remove('is-active'); dots[qi].classList.remove('is-active');
+      qi = i;
+      quotes[qi].classList.add('is-active'); dots[qi].classList.add('is-active');
+    };
+    dots.forEach((d, i) => d.addEventListener('click', () => showQuote(i)));
+    setInterval(() => showQuote((qi + 1) % quotes.length), 6000);
+
+    /* ---------- Newsletter ---------- */
+    $('#newsletterForm').addEventListener('submit', e => {
+      e.preventDefault();
+      e.target.innerHTML = '<p class="thanks">Welcome to the circle.</p>';
+    });
+
+    /* ---------- Back to top ---------- */
+    $('#toTop').addEventListener('click', e => { e.preventDefault(); scrollTo({ top: 0, behavior: 'smooth' }); });
+  })();
+  </script>
+</body>
+</html>
